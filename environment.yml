@@ -1,0 +1,22 @@
+name: dgm_env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  # core numerics
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  # notebook interface
+  - jupyterlab
+  - ipykernel
+  # pure-Python packages from conda-forge
+  - corner
+  - emcee
+  - pip
+  - pip:
+      - jax
+      - flax
+      - optax
+      - blackjax

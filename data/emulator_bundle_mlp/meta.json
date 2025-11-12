@@ -1,0 +1,23 @@
+{
+  "features": [
+    "age",
+    "eep",
+    "feh"
+  ],
+  "targets": [
+    "G_mag",
+    "BP_mag",
+    "RP_mag"
+  ],
+  "input_dim": 3,
+  "output_dim": 3,
+  "width": [
+    128,
+    128,
+    128
+  ],
+  "framework": {
+    "jax_version": "0.4.38",
+    "flax_version": "0.10.4"
+  }
+}
